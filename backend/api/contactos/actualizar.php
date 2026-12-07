@@ -61,3 +61,4 @@ $c['id'] = $id;
 $c['foto'] = $fotoFinal;
 
 responder(true, 'Contacto actualizado correctamente', ['data' => formatearContacto($c)]);
+
