@@ -1,0 +1,19 @@
+# Dependencias y compilados del Front-End
+node_modules/
+frontend/dist/
+
+# Credenciales de la base de datos (NUNCA subir a GitHub)
+backend/api/config/credenciales.php
+
+# Imágenes subidas por los usuarios (se conservan las carpetas)
+backend/api/uploads/usuarios/*
+!backend/api/uploads/usuarios/.gitkeep
+backend/api/uploads/contactos/*
+!backend/api/uploads/contactos/.gitkeep
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

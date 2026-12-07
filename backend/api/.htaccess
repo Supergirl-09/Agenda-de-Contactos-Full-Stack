@@ -1,0 +1,7 @@
+# Algunos hostings con Apache (AlwaysData, cPanel) no entregan el header
+# Authorization a PHP. Esta regla lo copia a la variable HTTP_AUTHORIZATION.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+</IfModule>

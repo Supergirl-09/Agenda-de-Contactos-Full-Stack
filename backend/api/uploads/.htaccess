@@ -1,0 +1,6 @@
+# Seguridad: impedir que se ejecuten scripts dentro de la carpeta de imágenes
+<FilesMatch "\.(php|php[0-9]|phtml|phar|cgi|pl|py|sh)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
