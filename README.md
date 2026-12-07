@@ -7,12 +7,12 @@ Aplicación web desacoplada para administrar contactos personales:
 - **Autenticación:** token propietario guardado en la base de datos con fecha de expiración (sin JWT ni `$_SESSION`).
 
 ## 👥 Integrantes y roles
-
-| Integrante | Usuario de GitHub | Rol |
+ | Usuario de GitHub | Rol |
 |---|---|---|
-| _Nombre completo 1_ | @usuario1 | Back-End: base de datos, configuración (PDO, CORS, token) y endpoints de autenticación. Publicación del API. |
-| Ramses Figueroa Santiz | @ramsesigueroasantiz | Back-End de contactos (CRUD) y vistas de contactos en Vue (listado, detalle, crear/editar, eliminar). |
-| _Nombre completo 3_ | @usuario3 | Front-End base: Vite, router, Pinia, servicio HTTP, login, registro, perfil y estilos. Publicación en GitHub Pages. |
+=======
+| 1. Ramírez Ovilla Luz María del Consuelo  | Supergirl-09 | Back-End: base de datos, configuración (PDO, CORS, token) y endpoints de autenticación. Publicación del API. |
+|2. Ramses Figueroa Santiz |ramsesfigueroasantiz| Back-End de contactos (CRUD) y vistas de contactos en Vue (listado, detalle, crear/editar, eliminar). |
+>>>>>>> Stashed changes
 
 ## 🌐 Enlaces
 
