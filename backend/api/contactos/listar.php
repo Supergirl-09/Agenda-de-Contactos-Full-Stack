@@ -23,4 +23,5 @@ $stmt->execute([$usuario['id']]);
 
 $contactos = array_map('formatearContacto', $stmt->fetchAll());
 
-responder(true, '', ['data' => $contactos]);
+responder(true, '', ['data' => $contactos]);  
+// 
