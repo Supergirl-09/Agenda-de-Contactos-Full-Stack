@@ -12,6 +12,7 @@ Aplicación web desacoplada para administrar contactos personales:
 =======
 | 1. Ramírez Ovilla Luz María del Consuelo  | Supergirl-09 | Back-End: base de datos, configuración (PDO, CORS, token) y endpoints de autenticación. Publicación del API. |
 |2. Ramses Figueroa Santiz |ramsesfigueroasantiz| Back-End de contactos (CRUD) y vistas de contactos en Vue (listado, detalle, crear/editar, eliminar). |
+| 3. Diany Briggith Dominguez Chacon | briggithchacon | |
 >>>>>>> Stashed changes
 
 ## 🌐 Enlaces
