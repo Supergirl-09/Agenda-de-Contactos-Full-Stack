@@ -28,4 +28,4 @@ if (!$contacto) {
     responder(false, 'Contacto no encontrado o no pertenece a tu cuenta.', [], 404);
 }
 
-responder(true, '', ['data' => formatearContacto($contacto)]);
+responder(true, '', ['data' => formatearContacto($contacto)]); 
