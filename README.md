@@ -11,7 +11,7 @@ Aplicación web desacoplada para administrar contactos personales:
 | Integrante | Usuario de GitHub | Rol |
 |---|---|---|
 | _Nombre completo 1_ | @usuario1 | Back-End: base de datos, configuración (PDO, CORS, token) y endpoints de autenticación. Publicación del API. |
-| _Nombre completo 2_ | @usuario2 | Back-End de contactos (CRUD) y vistas de contactos en Vue (listado, detalle, crear/editar, eliminar). |
+| Ramses Figueroa Santiz | @ramsesigueroasantiz | Back-End de contactos (CRUD) y vistas de contactos en Vue (listado, detalle, crear/editar, eliminar). |
 | _Nombre completo 3_ | @usuario3 | Front-End base: Vite, router, Pinia, servicio HTTP, login, registro, perfil y estilos. Publicación en GitHub Pages. |
 
 ## 🌐 Enlaces
